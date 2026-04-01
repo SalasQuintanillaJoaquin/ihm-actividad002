@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapa mental bancario</title>
+  <script src="https://gojs.net/latest/release/go.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Mapa mental: De la Percepción del Usuario al Sistema Real</h1>
+  <p>
+    Haz clic en el botón para alternar entre el <strong>modelo mental</strong>
+    del usuario novato y el <strong>modelo conceptual</strong> del sistema bancario.
+  </p>
+
+  <div id="diagram-container"></div>
+
+  <div id="controls">
+    <button id="toggleButton">Ver Modelo Conceptual del Sistema</button>
+
+    <div class="legend">
+      <div class="legend-item">
+        <div class="color-box user-color"></div>
+        <span>Modelo Mental del Usuario</span>
+      </div>
+
+      <div class="legend-item">
+        <div class="color-box system-color"></div>
+        <span>Modelo Conceptual del Sistema</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
